@@ -3,6 +3,12 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b38 - 2026-11-30
+
+**Additions**
+*Companion*
+- When the script raises a tsum's level cap, the companion app's tsum pickers show its new level without another Tsum List export.
+
 ## 6.0b37 - 2026-11-30
 
 **Additions**
