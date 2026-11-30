@@ -3,6 +3,12 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b39 - 2026-11-30
+
+**Additions**
+*Skills*
+- Alice & Cheshire skill added (Beta): plays as Pair Tsum and taps the Cheshire faces as soon as they appear.
+
 ## 6.0b38 - 2026-11-30
 
 **Additions**

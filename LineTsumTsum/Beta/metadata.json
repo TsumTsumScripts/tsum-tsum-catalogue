@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b38",
-  "Date": "2026-11-30 18:04:38",
-  "Hash": "e9f9d4d3be9499cc5778f7a47909fa54ba230fd9af2a3d16f7ad84b4da6659fd",
-  "File": "TsumTsum-Beta-6.0b38.zip",
-  "Message": "**Additions**\n*Companion*\n- When the script raises a tsum's level cap, the companion app's tsum pickers show its new level without another Tsum List export.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b39",
+  "Date": "2026-11-30 21:21:46",
+  "Hash": "77e9b530966f374d79adcd4c0d9be788d95057b6bcdad051791872e9bd4eedb6",
+  "File": "TsumTsum-Beta-6.0b39.zip",
+  "Message": "**Additions**\n*Skills*\n- Alice & Cheshire skill added (Beta): plays as Pair Tsum and taps the Cheshire faces as soon as they appear.\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b39",
+      "Date": "2026-11-30 21:21:46",
+      "Hash": "77e9b530966f374d79adcd4c0d9be788d95057b6bcdad051791872e9bd4eedb6",
+      "File": "TsumTsum-Beta-6.0b39.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b38",
       "Date": "2026-11-30 18:04:38",
@@ -34,13 +41,6 @@
       "Date": "2026-11-26 18:54:45",
       "Hash": "e8c2e3880f0a003d1e3e045a67b3f56ec580f6566d4ad9c464680293f7c41038",
       "File": "TsumTsum-Beta-6.0b35.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b34",
-      "Date": "2026-11-24 00:25:01",
-      "Hash": "712aa905fffe9010c8b576f050d2cf120791abc63895c81cf34207fb326c3891",
-      "File": "TsumTsum-Beta-6.0b34.zip",
       "MinHost": "4.0"
     }
   ]
