@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b36",
-  "Date": "2026-11-27 22:13:07",
-  "Hash": "62c7704080de80197afc7ca7736bf7802e4bc3839a09b4f9c7d4825999fb6167",
-  "File": "TsumTsum-Beta-6.0b36.zip",
-  "Message": "**Fixes**\n- If a sudden device shutdown corrupts the saved heart totals, the script now resets them instead of stopping at \"Screen offset and size\" on every start (merged up from 5.8).\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b37",
+  "Date": "2026-11-30 17:52:39",
+  "Hash": "95837a2936e644ab37a58b4416253b25add1fecdddc15e23986b3b032e884a61",
+  "File": "TsumTsum-Beta-6.0b37.zip",
+  "Message": "**Additions**\n*Companion*\n- The companion app's tsum pickers show each tsum's level and skill level from the last Tsum List export (export again to see them).\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b37",
+      "Date": "2026-11-30 17:52:39",
+      "Hash": "95837a2936e644ab37a58b4416253b25add1fecdddc15e23986b3b032e884a61",
+      "File": "TsumTsum-Beta-6.0b37.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b36",
       "Date": "2026-11-27 22:13:07",
@@ -34,13 +41,6 @@
       "Date": "2026-11-21 23:46:58",
       "Hash": "4c76e77e2ded246680f8fe5a31791f0a9e37d52519c5da7d560111cdbea8a7cc",
       "File": "TsumTsum-Beta-6.0b33.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b32",
-      "Date": "2026-11-20 07:49:18",
-      "Hash": "40820b8d5232cf0f7370746f4939bf5ff327d9d94ab769b50af028d652938f87",
-      "File": "TsumTsum-Beta-6.0b32.zip",
       "MinHost": "4.0"
     }
   ]

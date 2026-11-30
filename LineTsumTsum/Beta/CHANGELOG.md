@@ -3,6 +3,12 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b37 - 2026-11-30
+
+**Additions**
+*Companion*
+- The companion app's tsum pickers show each tsum's level and skill level from the last Tsum List export (export again to see them).
+
 ## 6.0b36 - 2026-11-27
 
 **Fixes**
