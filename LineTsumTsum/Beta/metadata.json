@@ -1,20 +1,13 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b38",
-  "Date": "2026-11-30 18:04:38",
-  "Hash": "e9f9d4d3be9499cc5778f7a47909fa54ba230fd9af2a3d16f7ad84b4da6659fd",
-  "File": "TsumTsum-Beta-6.0b38.zip",
-  "Message": "**Additions**\n*Companion*\n- When the script raises a tsum's level cap, the companion app's tsum pickers show its new level without another Tsum List export.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b37",
+  "Date": "2026-11-30 17:52:39",
+  "Hash": "95837a2936e644ab37a58b4416253b25add1fecdddc15e23986b3b032e884a61",
+  "File": "TsumTsum-Beta-6.0b37.zip",
+  "Message": "**Additions**\n*Companion*\n- The companion app's tsum pickers show each tsum's level and skill level from the last Tsum List export (export again to see them).\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
-    {
-      "Version": "6.0b38",
-      "Date": "2026-11-30 18:04:38",
-      "Hash": "e9f9d4d3be9499cc5778f7a47909fa54ba230fd9af2a3d16f7ad84b4da6659fd",
-      "File": "TsumTsum-Beta-6.0b38.zip",
-      "MinHost": "4.0"
-    },
     {
       "Version": "6.0b37",
       "Date": "2026-11-30 17:52:39",
@@ -41,6 +34,13 @@
       "Date": "2026-11-24 00:25:01",
       "Hash": "712aa905fffe9010c8b576f050d2cf120791abc63895c81cf34207fb326c3891",
       "File": "TsumTsum-Beta-6.0b34.zip",
+      "MinHost": "4.0"
+    },
+    {
+      "Version": "6.0b33",
+      "Date": "2026-11-21 23:46:58",
+      "Hash": "4c76e77e2ded246680f8fe5a31791f0a9e37d52519c5da7d560111cdbea8a7cc",
+      "File": "TsumTsum-Beta-6.0b33.zip",
       "MinHost": "4.0"
     }
   ]
