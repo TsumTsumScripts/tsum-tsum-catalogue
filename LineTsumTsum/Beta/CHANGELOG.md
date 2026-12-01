@@ -3,6 +3,11 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b40 - 2026-12-01
+
+**Fixes**
+- Tall phones (Pixel 11 Pro and others with a letterboxed game) no longer loop tapping buttons on the home screen: the script finds where the game sits before it taps anything.
+
 ## 6.0b39 - 2026-11-30
 
 **Additions**
