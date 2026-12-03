@@ -3,6 +3,17 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b41 - 2026-12-03
+
+**Additions**
+*Quick Bar*
+- Screenshot button: saves a clean screenshot of the game with GAP's bar hidden, whether the script is running, paused or stopped (needs GAP 4.17).
+*Settings*
+- Max round duration now goes up to 1440 minutes (24 hours), up from 60.
+
+**Fixes**
+- A run with Auto Play Game and every heart setting off now says "Nothing to do" instead of sitting silently after "Task loop started".
+
 ## 6.0b40 - 2026-12-01
 
 **Fixes**
