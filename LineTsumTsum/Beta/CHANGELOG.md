@@ -3,6 +3,12 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b42 - 2026-12-04
+
+**Additions**
+*Events*
+- Works with the GAP Companion Events add-on: monthly event screens are handled for you (picking a mission and pressing Play), and you are asked on your phone when a mission needs a different My Tsum.
+
 ## 6.0b41 - 2026-12-03
 
 **Additions**
