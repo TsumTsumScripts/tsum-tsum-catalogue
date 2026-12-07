@@ -3,6 +3,13 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b44 - 2026-12-07
+
+**Fixes**
+- Receiving mail one by one no longer crashes the game after 87 gifts.
+- A game stuck on its startup screen or on an unanswered unfamiliar screen is restarted instead of waiting for hours.
+- A game that crashes again while relaunching mid-round is relaunched again instead of the run stopping.
+
 ## 6.0b43 - 2026-12-07
 
 **Additions**
