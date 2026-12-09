@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b44",
-  "Date": "2026-12-07 08:14:10",
-  "Hash": "95a746c5afd04ba2041fdf3184b1b4898d142a4332bfc6a17419d10dfd1d7e24",
-  "File": "TsumTsum-Beta-6.0b44.zip",
-  "Message": "**Fixes**\n- Receiving mail one by one no longer crashes the game after 87 gifts.\n- A game stuck on its startup screen or on an unanswered unfamiliar screen is restarted instead of waiting for hours.\n- A game that crashes again while relaunching mid-round is relaunched again instead of the run stopping.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b45",
+  "Date": "2026-12-09 17:33:18",
+  "Hash": "9010760502b89944932b18a97fb3a14186b9159baf2cc98f9aba82e5339cdd47",
+  "File": "TsumTsum-Beta-6.0b45.zip",
+  "Message": "**Fixes**\n- A game that restarts mid-round no longer leaves the script playing a round that is gone; it starts over from the title.\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b45",
+      "Date": "2026-12-09 17:33:18",
+      "Hash": "9010760502b89944932b18a97fb3a14186b9159baf2cc98f9aba82e5339cdd47",
+      "File": "TsumTsum-Beta-6.0b45.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b44",
       "Date": "2026-12-07 08:14:10",
@@ -34,13 +41,6 @@
       "Date": "2026-12-03 19:51:25",
       "Hash": "752a6b5f8b6c4614128c71cf7cb6ff537353f2d0b0ac41b52324cb7da8d63a60",
       "File": "TsumTsum-Beta-6.0b41.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b40",
-      "Date": "2026-12-01 23:04:57",
-      "Hash": "378bf24369f81243d714f4909994801ff85a1a67916d4d93e70abdc6d4e2bd3d",
-      "File": "TsumTsum-Beta-6.0b40.zip",
       "MinHost": "4.0"
     }
   ]

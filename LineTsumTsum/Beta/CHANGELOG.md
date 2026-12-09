@@ -3,6 +3,11 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b45 - 2026-12-09
+
+**Fixes**
+- A game that restarts mid-round no longer leaves the script playing a round that is gone; it starts over from the title.
+
 ## 6.0b44 - 2026-12-07
 
 **Fixes**
