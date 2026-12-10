@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b45",
-  "Date": "2026-12-09 17:33:18",
-  "Hash": "9010760502b89944932b18a97fb3a14186b9159baf2cc98f9aba82e5339cdd47",
-  "File": "TsumTsum-Beta-6.0b45.zip",
-  "Message": "**Fixes**\n- A game that restarts mid-round no longer leaves the script playing a round that is gone; it starts over from the title.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b46",
+  "Date": "2026-12-10 07:15:44",
+  "Hash": "abffc730bdc0d7d71c41b92694d9a9996bec02abdb2ea115c6be96f4793f40c4",
+  "File": "TsumTsum-Beta-6.0b46.zip",
+  "Message": "**Fixes**\n- A stuck run now tells GAP Companion once restarting the game has not helped, even without the direction add-on.\n- The game's own white popups (an event mission card) are no longer mistaken for Android dialogs.\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b46",
+      "Date": "2026-12-10 07:15:44",
+      "Hash": "abffc730bdc0d7d71c41b92694d9a9996bec02abdb2ea115c6be96f4793f40c4",
+      "File": "TsumTsum-Beta-6.0b46.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b45",
       "Date": "2026-12-09 17:33:18",
@@ -34,13 +41,6 @@
       "Date": "2026-12-04 07:54:11",
       "Hash": "f629ca5254596f7f467b70a3902759068b0f1a22d706b7f1084228bcc158fd2a",
       "File": "TsumTsum-Beta-6.0b42.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b41",
-      "Date": "2026-12-03 19:51:25",
-      "Hash": "752a6b5f8b6c4614128c71cf7cb6ff537353f2d0b0ac41b52324cb7da8d63a60",
-      "File": "TsumTsum-Beta-6.0b41.zip",
       "MinHost": "4.0"
     }
   ]

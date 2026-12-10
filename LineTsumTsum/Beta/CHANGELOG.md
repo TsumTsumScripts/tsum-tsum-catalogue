@@ -3,6 +3,12 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b46 - 2026-12-10
+
+**Fixes**
+- A stuck run now tells GAP Companion once restarting the game has not helped, even without the direction add-on.
+- The game's own white popups (an event mission card) are no longer mistaken for Android dialogs.
+
 ## 6.0b45 - 2026-12-09
 
 **Fixes**
