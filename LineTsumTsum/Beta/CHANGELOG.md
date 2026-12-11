@@ -3,6 +3,11 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b48 - 2026-12-11
+
+**Fixes**
+- Startup no longer stalls on an empty white box over the splash screen: the game is closed and relaunched.
+
 ## 6.0b47 - 2026-12-11
 
 **Fixes**
