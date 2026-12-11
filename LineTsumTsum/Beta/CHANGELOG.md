@@ -3,6 +3,11 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b47 - 2026-12-11
+
+**Fixes**
+- Sorcerer Mickey+ plays like 6.0b30 again: hat chains make big magic bubbles at the default Maximum Chain Number, with no pause before each chain.
+
 ## 6.0b46 - 2026-12-10
 
 **Fixes**

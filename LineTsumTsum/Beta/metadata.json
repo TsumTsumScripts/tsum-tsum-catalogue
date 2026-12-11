@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b46",
-  "Date": "2026-12-10 07:15:44",
-  "Hash": "abffc730bdc0d7d71c41b92694d9a9996bec02abdb2ea115c6be96f4793f40c4",
-  "File": "TsumTsum-Beta-6.0b46.zip",
-  "Message": "**Fixes**\n- A stuck run now tells GAP Companion once restarting the game has not helped, even without the direction add-on.\n- The game's own white popups (an event mission card) are no longer mistaken for Android dialogs.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b47",
+  "Date": "2026-12-11 06:00:07",
+  "Hash": "bbe08b76d8e046eec0a84b2908caaadf60c3a868eedc7e129f3a05a58c707251",
+  "File": "TsumTsum-Beta-6.0b47.zip",
+  "Message": "**Fixes**\n- Sorcerer Mickey+ plays like 6.0b30 again: hat chains make big magic bubbles at the default Maximum Chain Number, with no pause before each chain.\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b47",
+      "Date": "2026-12-11 06:00:07",
+      "Hash": "bbe08b76d8e046eec0a84b2908caaadf60c3a868eedc7e129f3a05a58c707251",
+      "File": "TsumTsum-Beta-6.0b47.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b46",
       "Date": "2026-12-10 07:15:44",
@@ -34,13 +41,6 @@
       "Date": "2026-12-07 08:10:37",
       "Hash": "328eb3ddeafcea79009f6f0f25987d0126cc2b797fcbb78c9bd4d08d960a0785",
       "File": "TsumTsum-Beta-6.0b43.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b42",
-      "Date": "2026-12-04 07:54:11",
-      "Hash": "f629ca5254596f7f467b70a3902759068b0f1a22d706b7f1084228bcc158fd2a",
-      "File": "TsumTsum-Beta-6.0b42.zip",
       "MinHost": "4.0"
     }
   ]
