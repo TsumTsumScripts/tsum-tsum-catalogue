@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum - BETA",
-  "Version": "6.0b48",
-  "Date": "2026-12-11 16:45:24",
-  "Hash": "192b4a8a952b1519d4651ef0946eb05a9b756a4405ea7211b8b4743639099230",
-  "File": "TsumTsum-Beta-6.0b48.zip",
-  "Message": "**Fixes**\n- Startup no longer stalls on an empty white box over the splash screen: the game is closed and relaunched.\n\n_Testing build -- please report anything odd._",
+  "Version": "6.0b49",
+  "Date": "2026-12-19 03:51:51",
+  "Hash": "0b8316f2aa676c3e7ddefe5a86d471f8611e495f53ee3ff5425cb64d2d6027f1",
+  "File": "TsumTsum-Beta-6.0b49.zip",
+  "Message": "**Fixes**\n- Point Battles no longer ask \"Which Tsum?\" before every battle.\n- The daily Login Bonus dialog is closed instead of leaving the script stuck on it.\n- Bingo cards no longer get stuck after a round: completed missions are tapped through and every reward is closed.\n\n_Testing build -- please report anything odd._",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0b49",
+      "Date": "2026-12-19 03:51:51",
+      "Hash": "0b8316f2aa676c3e7ddefe5a86d471f8611e495f53ee3ff5425cb64d2d6027f1",
+      "File": "TsumTsum-Beta-6.0b49.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0b48",
       "Date": "2026-12-11 16:45:24",
@@ -34,13 +41,6 @@
       "Date": "2026-12-09 17:33:18",
       "Hash": "9010760502b89944932b18a97fb3a14186b9159baf2cc98f9aba82e5339cdd47",
       "File": "TsumTsum-Beta-6.0b45.zip",
-      "MinHost": "4.0"
-    },
-    {
-      "Version": "6.0b44",
-      "Date": "2026-12-07 08:14:10",
-      "Hash": "95a746c5afd04ba2041fdf3184b1b4898d142a4332bfc6a17419d10dfd1d7e24",
-      "File": "TsumTsum-Beta-6.0b44.zip",
       "MinHost": "4.0"
     }
   ]

@@ -3,6 +3,13 @@
 What shipped in each release, newest first. 
 _Testing build -- please report anything odd._
 
+## 6.0b49 - 2026-12-19
+
+**Fixes**
+- Point Battles no longer ask "Which Tsum?" before every battle.
+- The daily Login Bonus dialog is closed instead of leaving the script stuck on it.
+- Bingo cards no longer get stuck after a round: completed missions are tapped through and every reward is closed.
+
 ## 6.0b48 - 2026-12-11
 
 **Fixes**
