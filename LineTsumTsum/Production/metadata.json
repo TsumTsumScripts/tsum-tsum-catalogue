@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum",
-  "Version": "5.8",
-  "Date": "2026-11-27 22:11:35",
-  "Hash": "1b29a632fe75eb3cca25b5dec86810f66588c1a580863ec6a2b3f0aff522b998",
-  "File": "TsumTsum-5.8.zip",
-  "Message": "**Additions**\n*Tsums*\n- JP-only tsums have English names (Outdoor Mickey, Jim Hawkins, Spider-Man and the rest), shown on the international game until it names them.\n- The four newest JP tsums are recognised before a round and in the Tsum List: Aladdin+, Alice & Cheshire Cat, Doctor Doom and Lady (Charm).\n\n**Fixes**\n- Buzz+, Gary, Judy & Nick, Daruma Minnie and Woody+ show their English names on the international game.\n- Pressing Play twice no longer starts the script twice, which had two copies tapping the board at once so no chains were made.\n- The Tsum List now names the five newest JP tsums (Lorcana Belle, Cruella, Donald and Woody, and Sorcerer's Apprentice Mickey+) instead of leaving them blank.\n- Mocha, Pudding and Souffle are no longer listed as international tsums; they are JP-only.\n- If a sudden device shutdown corrupts the saved heart totals, the script now resets them instead of stopping at \"Screen offset and size\" on every start.",
-  "MinHost": "3.3",
+  "Version": "6.0",
+  "Date": "2026-12-21 07:49:43",
+  "Hash": "b9f96d28e9f0456eb631835ffa79c786046beb5785f39fb6acd1f0ad1fadb990",
+  "File": "TsumTsum-6.0.zip",
+  "Message": "**Additions**\n*Skills*\n- Five new skills: Sorcerer Mickey+, KH2 Cloud, Alice & Cheshire, Magic Wand Change and Colorful Mickey (Set).\n- Auto Set Skill Level takes the skill level from your Tsum List for the tsum you have selected.\n- Rapunzel+ and Cinderella clear more, and Villains Set uses its skill as soon as the gauge is full.\n- Coronation Day Elsa now plays as Burst, which earns about 2.6x the coins of her old skill.\n- Marie, Miss Bunny, Rabbit, Moana and Horn Hat Mickey are now played by Burst+Bubbles. Saved settings switch over by themselves.\n*Gameplay*\n- Faster play, with shorter taps, quicker large Tsum detection and less waiting between chains and rounds.\n- Maximum Chain Number can be set to 0 for no limit.\n- Max round duration goes up to 24 hours.\n*Quick Bar and presets*\n- New Time out button that stops playing and lets the current round run out.\n- New Screenshot button that saves the game screen without GAP's bar (needs GAP 4.17).\n- Last round can be tapped while the script is running.\n- Presets can be renamed, and No preset brings back your own settings.\n*GAP Companion*\n- Take over pauses the script so you can direct the game from your phone, and it can ask you for help on a screen it does not know.\n- Your phone is notified when a run stops, a chore finishes or the script is stuck.\n- Presets sync between your devices and your phone.\n- Chore Now buttons work while the script is stopped, and workflows can restart the device.\n- Tsum pickers show each tsum's level and skill level from your last Tsum List export.\n- Supports GAP Companion add-ons, including one for monthly events.\n*Boxes and stats*\n- Buy open box can buy 10 at a time until the box is sold out.\n- Buy 5▸4 Tickets buys as many 5▸4 Ticket ×1 as you set from the Item Store with Medals.\n- When your tsum is not recognised, Which tsum? on the Quick Bar lets you pick it so its rounds are recorded.\n*Platform*\n- Requires General Automation Platform 4.0 or newer.\n\n**Fixes**\n- The game is reopened after a crash mid-round, and restarted when it is stuck on its startup screen.\n- Bingo cards, the daily Login Bonus and the coloring event's tip no longer leave the script stuck.\n- Sending hearts no longer stops partway down the friend list.\n- Receiving mail one by one no longer crashes the game after 87 gifts or gets stuck on a new-tsum card.\n- Bonus items no longer all flip on and off before a round.\n- A round interrupted by another app picks up where it left off.\n- Chernabog's and Dapper Hat Mickey's skills no longer make the script think the round is over.\n- Auto Unlock MyTsum Level now works for a capped MyTsum on JP.\n- Tall phones and phones with a camera cutout are lined up automatically, so the Special Screen Ratio setting is gone.",
+  "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.0",
+      "Date": "2026-12-21 07:49:43",
+      "Hash": "b9f96d28e9f0456eb631835ffa79c786046beb5785f39fb6acd1f0ad1fadb990",
+      "File": "TsumTsum-6.0.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "5.8",
       "Date": "2026-11-27 22:11:35",
@@ -34,13 +41,6 @@
       "Date": "2026-10-22 07:01:45",
       "Hash": "2bba5970d23ceeea2a960d5bc769c1e5c04c0626ba5e14a7f79cd2033f393c53",
       "File": "TsumTsum-5.5.zip",
-      "MinHost": "3.3"
-    },
-    {
-      "Version": "5.4",
-      "Date": "2026-10-20 06:54:12",
-      "Hash": "1e58a7a204561893c1ec6a24dd5a5d0041054ccb4d92e3572abfd0c2a048d114",
-      "File": "TsumTsum-5.4.zip",
       "MinHost": "3.3"
     }
   ]
