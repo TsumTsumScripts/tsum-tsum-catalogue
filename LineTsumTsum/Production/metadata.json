@@ -1,13 +1,20 @@
 {
   "Game": "Tsum Tsum",
   "Name": "Tsum Tsum",
-  "Version": "6.0",
-  "Date": "2026-12-21 07:49:43",
-  "Hash": "b9f96d28e9f0456eb631835ffa79c786046beb5785f39fb6acd1f0ad1fadb990",
-  "File": "TsumTsum-6.0.zip",
-  "Message": "**Additions**\n*Skills*\n- Five new skills: Sorcerer Mickey+, KH2 Cloud, Alice & Cheshire, Magic Wand Change and Colorful Mickey (Set).\n- Auto Set Skill Level takes the skill level from your Tsum List for the tsum you have selected.\n- Rapunzel+ and Cinderella clear more, and Villains Set uses its skill as soon as the gauge is full.\n- Coronation Day Elsa now plays as Burst, which earns about 2.6x the coins of her old skill.\n- Marie, Miss Bunny, Rabbit, Moana and Horn Hat Mickey are now played by Burst+Bubbles. Saved settings switch over by themselves.\n*Gameplay*\n- Faster play, with shorter taps, quicker large Tsum detection and less waiting between chains and rounds.\n- Maximum Chain Number can be set to 0 for no limit.\n- Max round duration goes up to 24 hours.\n*Quick Bar and presets*\n- New Time out button that stops playing and lets the current round run out.\n- New Screenshot button that saves the game screen without GAP's bar (needs GAP 4.17).\n- Last round can be tapped while the script is running.\n- Presets can be renamed, and No preset brings back your own settings.\n*GAP Companion*\n- Take over pauses the script so you can direct the game from your phone, and it can ask you for help on a screen it does not know.\n- Your phone is notified when a run stops, a chore finishes or the script is stuck.\n- Presets sync between your devices and your phone.\n- Chore Now buttons work while the script is stopped, and workflows can restart the device.\n- Tsum pickers show each tsum's level and skill level from your last Tsum List export.\n- Supports GAP Companion add-ons, including one for monthly events.\n*Boxes and stats*\n- Buy open box can buy 10 at a time until the box is sold out.\n- Buy 5▸4 Tickets buys as many 5▸4 Ticket ×1 as you set from the Item Store with Medals.\n- When your tsum is not recognised, Which tsum? on the Quick Bar lets you pick it so its rounds are recorded.\n*Platform*\n- Requires General Automation Platform 4.0 or newer.\n\n**Fixes**\n- The game is reopened after a crash mid-round, and restarted when it is stuck on its startup screen.\n- Bingo cards, the daily Login Bonus and the coloring event's tip no longer leave the script stuck.\n- Sending hearts no longer stops partway down the friend list.\n- Receiving mail one by one no longer crashes the game after 87 gifts or gets stuck on a new-tsum card.\n- Bonus items no longer all flip on and off before a round.\n- A round interrupted by another app picks up where it left off.\n- Chernabog's and Dapper Hat Mickey's skills no longer make the script think the round is over.\n- Auto Unlock MyTsum Level now works for a capped MyTsum on JP.\n- Tall phones and phones with a camera cutout are lined up automatically, so the Special Screen Ratio setting is gone.",
+  "Version": "6.1",
+  "Date": "2026-12-24 05:13:07",
+  "Hash": "1c87be7e39928382736e15cdabe396062d8d1d210974dbad52bc92c315a59a5d",
+  "File": "TsumTsum-6.1.zip",
+  "Message": "**Additions**\n*Tsums*\n- The six newest JP tsums are recognised before a round and in the Tsum List: Driver Stitch, Queen Anna, Conductor Mickey+, Minnie+, Daruma Baymax and Winter Ariel.\n\n**Fixes**\n- Laundry Hero Stitch (Change), Master Shape-Shifter Maui, Dug, Raya+ and Jim Hawkins show their English names on the international game instead of their Japanese ones.",
   "MinHost": "4.0",
   "Versions": [
+    {
+      "Version": "6.1",
+      "Date": "2026-12-24 05:13:07",
+      "Hash": "1c87be7e39928382736e15cdabe396062d8d1d210974dbad52bc92c315a59a5d",
+      "File": "TsumTsum-6.1.zip",
+      "MinHost": "4.0"
+    },
     {
       "Version": "6.0",
       "Date": "2026-12-21 07:49:43",
@@ -34,13 +41,6 @@
       "Date": "2026-10-24 17:54:21",
       "Hash": "caac251b96ef9c202c3f47fcb944184030d7f768de850a3721542ba57964afca",
       "File": "TsumTsum-5.6.zip",
-      "MinHost": "3.3"
-    },
-    {
-      "Version": "5.5",
-      "Date": "2026-10-22 07:01:45",
-      "Hash": "2bba5970d23ceeea2a960d5bc769c1e5c04c0626ba5e14a7f79cd2033f393c53",
-      "File": "TsumTsum-5.5.zip",
       "MinHost": "3.3"
     }
   ]

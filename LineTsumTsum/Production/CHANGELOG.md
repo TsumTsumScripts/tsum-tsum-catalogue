@@ -1,6 +1,15 @@
 # Tsum Tsum
 
 What shipped in each release, newest first. 
+## 6.1 - 2026-12-24
+
+**Additions**
+*Tsums*
+- The six newest JP tsums are recognised before a round and in the Tsum List: Driver Stitch, Queen Anna, Conductor Mickey+, Minnie+, Daruma Baymax and Winter Ariel.
+
+**Fixes**
+- Laundry Hero Stitch (Change), Master Shape-Shifter Maui, Dug, Raya+ and Jim Hawkins show their English names on the international game instead of their Japanese ones.
+
 ## 6.0 - 2026-12-21
 
 **Additions**
